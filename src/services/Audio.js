@@ -2,7 +2,7 @@
 
 import { StorageService } from './Storage.js';
 import bassBgmUrl from '../../bass.flac';
-import menuBgmUrl from '../../main menu 2.wav';
+import menuBgmUrl from '../../main-menu-2.ogg';
 import bossBgmUrl from '../../musely-Simbounce OOO.mp3';
 
 const WORLD_THEMES = {
@@ -1273,7 +1273,7 @@ class SoundSynth {
     this.stopBGM(worldChanged);
     if (this.muted || this.bgmMuted) return;
 
-    // 1. Custom Main Menu Soundtrack ('main menu 2.wav')
+    // 1. Custom Main Menu Soundtrack ('main-menu-2.ogg')
     if (this.currentWorldId === 'MENU') {
       const audio = this.getMenuAudio();
       if (audio) {
