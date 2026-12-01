@@ -1,0 +1,122 @@
+Make a game just like ooo simulation using the images. It is a simulation game so the player doesn't actually control what happens in battle. There will be an unlocking system to unlock new characters, along with characters themed from different games.
+
+You only take the art style from the pictures, not the actual characters. We'll be making different characters. For clarification, those are balls bouncing on screen.
+
+DO NOT ADD ANY EXTRA CHARACTERS BESIDES THE ONES I HAVE GIVEN YOU. Anything that is unfinished just leave blank. Put utmost care into the frontend.
+
+Characters can equip elements. Elements give them different properties during battle. Elements can be bought from the shop with coins and equipped. These are the elements:
+
+Fire: Deals 1 damage per tick every time the user uses their main attack for 7 ticks (the game ticks 3 times per second.)
+
+Wind: Increases knockback for main attacks. Cheaper.
+
+Water: Every time the user uses a main attack, the battlefield fills up 10% with water. Once the battlefield is filled with water, the enemy starts taking 3 damage per tick in drowning damage for rest of the battle. Costs extra.
+
+Thunder: Every time the user lands a main attack, the enemy is stunned for 5 ticks being unable to move or act and taking 1 damage per tick. Costs extra.
+
+Magic: For every 20 damage the user deals or takes, they summon a clone of themselves with 10hp. The clone can do everything the main can but does not have the affinity. Very expensive.
+
+Oozing: When the user dies, they split into 4 clones with 15hp each that can do everything they can. The clones cannot split again.
+
+Piercing: The user deals 10% more damage with main attacks. Cheaper.
+
+Poison: Same as fire except looks green.
+
+Ice: Every main attack that connects applies one chill counter to the opponent. Any opponent can have a maximum of 3 chill counters on it. Each chill counter slows the opponents movement speed and cooldowns by 10%. Once the opponent has 3 chill counters, they freeze in place for 5 seconds taking double damage from attacks and being unable to move or act. Expensive.
+
+The games is played using wasd or arrow keys to move your ball, and the action button (usually spacebar or right shift/left shift in local 2p) to perform a main attack. They attack each other in different ways. There are many different characters. You unlock them with coins, and you get coins by winning battles against cpu's. The cpu's do not have elements. In order to unlock characters, you buy packs from the shop, similar to blooket.
+
+Packs: There are a bunch of different packs. The packs are:
+Basic Pack
+Minecraft Pack
+PVZ Pack (All plants in the PVZ pack randomly get plant fooded throughout the battle at a max of once every 10 seconds. Their plant food ability is stated)
+
+Characters: All characters deal 1 damage whenever they collide with another character. the format I'll be listing characters in will be: Name (how they attack) [pack they're unlocked from] /rarity/ {usable elements + synergies} -main attack damage- "anything else" These are the following characters (legendaries cannot equip elements unless otherwise noted):
+
+Baseball Bat (They charge up their bat, then swing. The bat swing is a melee attack, just like stick from ooo simulation. Spawns Baseballs randomly on the battlefield. If Baseball Bat hits a baseball with its main attack, it bounces rapidly off the walls dealing damage to the enemy and losing momentum.) [Basic] /Rare/ {all} -7-
+
+Spear (They throw a spear at the enemy pinning them to the wall, the enemy flies to the wall and gets stuck there for 2 seconds) [Basic] /Common/ {all} -3-
+
+Sniper (Shoots bullets with a long cooldown between shots) [Basic] /Epic/ {all} -11-
+
+Tank (Shoots explosive shells that deal 10 damage per shell) [Basic] /Legendary/ {none} -10-
+
+Army Commander (Lunges in with a spear but does not throw it, every time it takes/deals 5 damage is summons a 1hp clone. Clones cannot summon other clones. Clones deal 10% of army commander's normal dmg.) [Basic] /Legendary/ {none} -7-
+
+Landmine (Plants high damage landmines in the ground every 5 seconds that stun enemies for 3 seconds) [Basic] /Legendary/ {none} -12-
+
+Brawler (has no special ability, can only attack by colliding with an enemy like normal. This is the character you start with.) [Basic] /Common/ {all} -N/A-
+
+Football star (Every 5 seconds, charges into opponent at high speed dealing 5 damage. Also summons footballs around the battlefield. If football star collides into a football, the football bounces gradually losing momentum and dealing damage to opponents, similar to baseball bat.) [Basic] /Common/ {all} -5-
+
+Shuriken (throws five shurikens all around itself dealing 5 damage per shuriken) [Basic] /Epic/ {all} -5 (25 total)-
+
+Snowball (Attacks similar to shuriken, but throws snowballs instead of shurikens that automatically have the chill effect) [Basic] /Epic/ {cannot equip elements, has ice affinity}
+
+Farmer (plants a crop once every 5 seconds. If they cross by that crop again, they water the crop and it grows into a random real world based edible plant like a carrot or a potato etc, if they cross by that plant for the third time, they eat the plant healing 15 hp. This character can only deal damage by colliding with an opponent) [Basic] /Rare/ {all} -N/A-
+
+Boomerang (throws a boomerang every 2 seconds that comes back to the user. When the boomerang returns, the user has a 50% chance to throw it again instantly with a 30% speed boost. This can happen an infinite amount of times with a 2% chance decrease for every activation in a row, and the speed boost stacks with every activation in a row. Both the chance decrease and the boost stacking get removed after the boomerang combo activation ends.) [Basic] /Rare/ {all} -5-
+
+Drum (Every time the user bounces off of a wall, they send a shockwave dealing 2 damage.) [Basic] /Common/ {all} -2-
+
+Racer (Every 5 seconds, the user charges up for 3 seconds before crashing into the opponent for 10 damage.) [Basic] /Legendary/ {none} -10-
+
+Dog (Whenever the user gets close enough to the opponent, it bites them for 3 damage.) [Basic] /Common/ {all} -3-
+
+Cat (Whenever the user gets close enough to the opponent, it claws them for 3 damage, same as dog.) [Basic] /Common/ {all} -3-
+
+Bomber (throws bombs at the opponent dealing 5 damage and setting them on fire) [Basic] /Epic/ {cannot equip elements, has fire affinity} -5-
+
+Hypno (Puts opponent to sleep once every ten seconds, making them unable to act. Opponents wake up after receiving 10 damage, and this main attack deals 5) [Basic] /Epic/ {all} -5-
+
+Chicken (only has 50 max hp, lays eggs every 2 seconds that hack instantly into baby chickens. The chicks start out at 5 hp and gain 1hp per tick, once a chick reaches 50hp, it turns into a fully grown chicken that can lay more eggs. This character can only deal damage by collision, but deal 2 damage every time doing so.) [Minecraft] /Rare/ {all} -N/A (2)-
+
+Skeleton (Shoots arrows at the opponent using a bow, shoots once per second dealing 3 damage.) [Minecraft] /Common/ {all} -3-
+
+Ghast (Bigger than the average character, shoots fireballs that set the opponent on fire and deal 5 damage) [Minecraft] /Rare/ {cannot equip elements, fire affinity} -5-
+
+Creeper (Blows up every 10 seconds dealing 20 damage to the opponent but 10 damage to itself at the same time) [Minecraft] /Rare/ {all} -20 (recoil 10)-
+
+Drowned (Charges up a trident and then throws it at the opponent, pinning them to the wall.) [Minecraft] /Epic/ {can only equip the lightning element, has water affinity, with the lightning element equipped, instead of normally stunning the opponent the opponent gets struck by lightning for an extra 8 damage for every main attack that successfully lands and also stuns the opponent.} -7-
+
+Steve (attacks with his sword dealing 7 damage. Attack in a sweeping attack meaning that he has a greater chance of landing his blow.) [Minecraft] /Rare/ {all} -7-
+
+Flint and steel (sets random parts of the arena on fire every 1-5 seconds and also sets the opponent on fire whenever colliding with them. If an opponent makes contact with a lit part of the battlefield, they take 2 damage and get set on fire and the fire disappears, and the fire will naturally disappear after 7 seconds) [Minecraft] /Rare/ {all} -2-
+
+Electric Currant (shocks opponents from an extreme close range with a 0.5 second cooldown, if another electric synergy character from the PVZ pack is on its team, then the electric currant creates a fence of lightning between itself and the other character that lasts until either one dies.) [PVZ] /Rare/ {thunder affinity, cannot equip elements} -shock deals 2 damage, chain lightning deals 2 damage per tick-
+
+Peashooter (Fires one pea at the opponent every 2 seconds dealing 2 damage per pea. Plant Food: removes cooldown for 2 seconds) [PVZ] /Common/ {all, but when equipping the ice or fire element damage gets boosted by 20%, and when equipping the thunder element the peas will pass through the opponent shocking any others it encounters. Its thunder form has affinity with electric currant} -2-
+
+Iron Golem (takes 50% less knockback, deals 10 damage per collision) [Minecraft] /Legendary/ {none} -N/A(10)-
+
+Wither (launches 3 skulls at the opponent dealing 5 damage per skull and applying the poison effect to them, if below 10% hp then fires blue skulls dealing 10 damage per skull and still applying poison) [Minecraft] /Legendary/ {none} -5/10-
+
+Warden (every time the warden takes damage or bounces off the wall, it releases a shockwave at the opponent dealing 3 damage, and deals 5 damage on collision. If its hp drops below 10%, it fires a huge sonic boom dealing 20 damage) [Minecraft] /Legendary/ {none} -3/5-
+
+Ender Dragon (shoots enderdragon fireballs every 2 seconds that cause an AOE cloud of purple fire that last for 10 seconds and deals 1 damage per tick if the opponent is inside it) [Minecraft] /Legendary/ {none} -1 per tick-
+
+Moon Bean (explosive purple suns periodically fall on the battlefield dealing 3 damage to enemies plus setting them on fire. Plant Food: purple suns appear 5 times as fast for 10seconds.) [PVZ] /Rare/ {all except fire, fire affinity} -3-
+
+Repeater (fires one pea every 1.5 seconds at the opponent dealing 2 damage per pea. Plant Food: No cooldown for 3 seconds.) [PVZ] /Rare/ {all} -2-
+
+Gatling Pea (Fires one pea every 1 second at the opponent dealing 2 damage per pea. Plant Food: No cooldown for 4 seconds.) [PVZ] /Epic/ {all, but fire element increases damage by 20%} -2-
+
+Threepeater (Fires three peas at the opponent every 2 seconds dealing 2 damage per pea. Plant Food: No cooldown for 3 seconds.) [PVZ] /Epic/ {all} -2 (max 6)-
+
+Citron (Charges up a blast for five seconds and then fires it dealing 10 damage. Plant Food: fires a plasma ball dealing 4x the damage and passing through enemies) [PVZ] /Rare/ {all} -10-
+
+Cricket Bat (When the action button is held, the bat starts swinging around the user slowly gaining speed until it is very fast. Once the opponent gets hit by the bat a max of 3 times or 10 seconds elapse, the bat stops swinging and has a cooldown of 5 seconds. Cricket bat also summons cricket balls all around the battlefienldand if it ends up hitting one it counts to the hitting counter and the cricket ball goes flying dealing damage just like a baseball) [basic] /Epic/ {all} -1 all the way to 10 depending on speed-
+
+Mace (When the action button is pressed, mace shoots itself toward the opponent with a wind charge and if the button is pressed while it is flying then the mace swings dealing damage depending on how close to the opponent mace is.) [Minecraft] /Epic/ {all} -3 all the way to 7-
+
+Wind Charge (Press the action button to throw a wind charge, when the wind charge hits it causes extra knockback) [Minecraft] /rare/ {wind affinity, cannot equip elements} -2-
+
+Builder (Places blocks on the battlefield with the action button that slowly break with damage. The blocks can tank hits and a block can be placed once per 1.5 seconds. If a player takes high knock back and crashes into a block, they get stuck inside and take 3 damage per tick for 2 seconds in suffocation damage.) [Minecraft] /Common/ {none} -blocks tank 2 all the way to 6 damage-
+
+Gloom Shroom (Shoots spores all around itself that dissipate at close range with a 0.75 second cooldown. Plant Food: Shoots spores continuously dealing 1.5x damage for 10 seconds.) [PVZ] /Common/ {poison affinity, cannot equip elements} -2-
+
+Gargantuar (slams down its mallet that takes 1 second to come down and has a 2 second cooldown, summons 2 imps at 5 hp when its hp drops below 40) [PVZ] /Legendary/ -10-
+
+Lightning Reed (shocks opponent using the action button once per 4 seconds dealing 4 damage and also causing chain lightning to hit nearby opponents for 2 damage. Has synergy with electric currant. Plant Food: ) [PVZ] /Rare/ {lightning affinity, cannot equip elements} -4-
+
+Zoybean (When the action button is pressed, it summons a tofu zombie with a 10 second cooldown within summons. Zoybean can summon the following zombies: Basic Zombie, has 5 hp and deals 3 damage in a close range punch. Carrothead, has 10 hp and does the same as basic zombie. Melonhead, 15 hp same as the other two. Zomboid gargantuar (summoned with plant food only), same as gargantuar but with 25 hp.

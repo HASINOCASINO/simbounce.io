@@ -1,0 +1,211 @@
+// Element definitions for Simbounce / OOO Tournament
+export const ELEMENTS = {
+  FIRE: {
+    id: 'FIRE',
+    name: 'Fire',
+    cost: 150,
+    forgeCost: 350,
+    ascendCost: 700,
+    ascendShardCost: 3,
+    color: '#ff4400',
+    particleColor: '#ff6600',
+    description: 'Deals 1 damage per tick for 7 ticks on main attack.',
+    forgedDescription: 'FORGED II: Deals 2 damage per tick for 9 ticks on main attack!',
+    ascendedDescription: 'ASCENDED III: Deals 3 damage per tick for 11 ticks (Inferno DoT)!',
+    dotDamage: 1,
+    dotTicks: 7,
+    forgedStats: { dotDamage: 2, dotTicks: 9 },
+    ascendedStats: { dotDamage: 3, dotTicks: 11 },
+    icon: '🔥'
+  },
+  WIND: {
+    id: 'WIND',
+    name: 'Wind',
+    cost: 80,
+    forgeCost: 250,
+    ascendCost: 550,
+    ascendShardCost: 3,
+    color: '#00e5ff',
+    particleColor: '#a0f0ff',
+    description: 'Increases knockback for main attacks (1.8x).',
+    forgedDescription: 'FORGED II: Massive knockback for main attacks (2.4x)!',
+    ascendedDescription: 'ASCENDED III: Hurricane knockback for main attacks (3.0x)!',
+    knockbackMultiplier: 1.8,
+    forgedStats: { knockbackMultiplier: 2.4 },
+    ascendedStats: { knockbackMultiplier: 3.0 },
+    icon: '💨'
+  },
+  WATER: {
+    id: 'WATER',
+    name: 'Water',
+    cost: 250,
+    forgeCost: 450,
+    ascendCost: 850,
+    ascendShardCost: 3,
+    color: '#0088ff',
+    particleColor: '#33aaff',
+    description: 'Main attacks fill arena 10% with water. At 100%, enemy takes 3 drown dmg/tick.',
+    forgedDescription: 'FORGED II: Fills arena 16% per attack & deals 5 drown dmg/tick!',
+    ascendedDescription: 'ASCENDED III: Fills arena 22% per attack & deals 8 drown dmg/tick!',
+    waterFillPerAttack: 10,
+    drownDmgPerTick: 3,
+    forgedStats: { waterFillPerAttack: 16, drownDmgPerTick: 5 },
+    ascendedStats: { waterFillPerAttack: 22, drownDmgPerTick: 8 },
+    icon: '💧'
+  },
+  THUNDER: {
+    id: 'THUNDER',
+    name: 'Thunder',
+    cost: 250,
+    forgeCost: 450,
+    ascendCost: 850,
+    ascendShardCost: 3,
+    color: '#ffea00',
+    particleColor: '#ffff77',
+    description: 'Main attacks stun enemy for 5 ticks (1 dmg/tick, immobilized).',
+    forgedDescription: 'FORGED II: Stuns enemy for 7 ticks & deals 2 dmg/tick!',
+    ascendedDescription: 'ASCENDED III: Stuns enemy for 9 ticks & deals 3 dmg/tick!',
+    stunTicks: 5,
+    stunDmgPerTick: 1,
+    forgedStats: { stunTicks: 7, stunDmgPerTick: 2 },
+    ascendedStats: { stunTicks: 9, stunDmgPerTick: 3 },
+    icon: '⚡'
+  },
+  MAGIC: {
+    id: 'MAGIC',
+    name: 'Magic',
+    cost: 500,
+    forgeCost: 750,
+    ascendCost: 1200,
+    ascendShardCost: 3,
+    color: '#d000ff',
+    particleColor: '#f077ff',
+    description: 'Summons a 10 HP clone every 20 damage dealt or taken.',
+    forgedDescription: 'FORGED II: Summons an 18 HP clone every 15 damage dealt or taken!',
+    ascendedDescription: 'ASCENDED III: Summons a 26 HP clone every 12 damage dealt or taken!',
+    dmgThreshold: 20,
+    cloneHp: 10,
+    forgedStats: { dmgThreshold: 15, cloneHp: 18 },
+    ascendedStats: { dmgThreshold: 12, cloneHp: 26 },
+    icon: '✨'
+  },
+  OOZING: {
+    id: 'OOZING',
+    name: 'Oozing',
+    cost: 200,
+    forgeCost: 400,
+    ascendCost: 750,
+    ascendShardCost: 3,
+    color: '#33cc33',
+    particleColor: '#66ff66',
+    description: 'On death, user splits into 4 clones with 15 HP each.',
+    forgedDescription: 'FORGED II: On death, splits into 5 clones with 22 HP each!',
+    ascendedDescription: 'ASCENDED III: On death, splits into 6 clones with 30 HP each!',
+    cloneCount: 4,
+    cloneHp: 15,
+    forgedStats: { cloneCount: 5, cloneHp: 22 },
+    ascendedStats: { cloneCount: 6, cloneHp: 30 },
+    icon: '🧪'
+  },
+  PIERCING: {
+    id: 'PIERCING',
+    name: 'Piercing',
+    cost: 90,
+    forgeCost: 300,
+    ascendCost: 600,
+    ascendShardCost: 3,
+    color: '#ff9900',
+    particleColor: '#ffbb55',
+    description: 'Deals 10% more damage with main attacks.',
+    forgedDescription: 'FORGED II: Deals 25% more damage with main attacks!',
+    ascendedDescription: 'ASCENDED III: Deals 40% more damage with main attacks!',
+    dmgMultiplier: 1.10,
+    forgedStats: { dmgMultiplier: 1.25 },
+    ascendedStats: { dmgMultiplier: 1.40 },
+    icon: '🏹'
+  },
+  POISON: {
+    id: 'POISON',
+    name: 'Poison',
+    cost: 150,
+    forgeCost: 350,
+    ascendCost: 700,
+    ascendShardCost: 3,
+    color: '#00cc44',
+    particleColor: '#33ff66',
+    description: 'Deals 1 damage per tick for 7 ticks (green DoT).',
+    forgedDescription: 'FORGED II: Deals 2 damage per tick for 9 ticks (virulent DoT)!',
+    ascendedDescription: 'ASCENDED III: Deals 3 damage per tick for 11 ticks (plague DoT)!',
+    dotDamage: 1,
+    dotTicks: 7,
+    forgedStats: { dotDamage: 2, dotTicks: 9 },
+    ascendedStats: { dotDamage: 3, dotTicks: 11 },
+    icon: '☣️'
+  },
+  ICE: {
+    id: 'ICE',
+    name: 'Ice',
+    cost: 300,
+    forgeCost: 500,
+    ascendCost: 950,
+    ascendShardCost: 3,
+    color: '#88e0ff',
+    particleColor: '#ffffff',
+    description: 'Applies chill counter (max 3). At 3, target freezes for 5s taking double damage.',
+    forgedDescription: 'FORGED II: Freezes in only 2 hits for 6.5s taking 2.4x shatter damage!',
+    ascendedDescription: 'ASCENDED III: Freezes in 2 hits for 8.0s taking 2.85x absolute-zero damage!',
+    maxChill: 3,
+    slowPerChill: 0.10,
+    freezeDurationSec: 5,
+    freezeDmgMultiplier: 2.0,
+    forgedStats: { maxChill: 2, slowPerChill: 0.15, freezeDurationSec: 6.5, freezeDmgMultiplier: 2.4 },
+    ascendedStats: { maxChill: 2, slowPerChill: 0.22, freezeDurationSec: 8.0, freezeDmgMultiplier: 2.85 },
+    icon: '❄️'
+  },
+  VAMPIRISM: {
+    id: 'VAMPIRISM',
+    name: 'Vampirism',
+    cost: 350,
+    forgeCost: 550,
+    ascendCost: 1000,
+    ascendShardCost: 3,
+    color: '#dc2626',
+    particleColor: '#f87171',
+    description: 'Main attacks steal 25% of damage dealt as HP (min +1 HP per hit).',
+    forgedDescription: 'FORGED II: Main attacks steal 40% of damage dealt as HP (min +2 HP per hit)!',
+    ascendedDescription: 'ASCENDED III: Main attacks steal 55% of damage dealt as HP (min +3 HP) & overheal into Shield!',
+    lifestealRatio: 0.25,
+    minHeal: 1,
+    overhealShield: false,
+    forgedStats: { lifestealRatio: 0.40, minHeal: 2 },
+    ascendedStats: { lifestealRatio: 0.55, minHeal: 3, overhealShield: true },
+    icon: '🧛'
+  },
+  KARMA: {
+    id: 'KARMA',
+    name: 'Poison', // Hidden as Poison in UI
+    cost: 0,
+    forgeCost: 0,
+    color: '#a855f7',
+    particleColor: '#c084fc',
+    description: 'Deals 1 damage per tick for 7 ticks with purple karma aura.',
+    dotDamage: 1,
+    dotTicks: 7,
+    icon: '☣️',
+    isHidden: true
+  }
+};
+
+export function getEffectiveElement(id, level = 1) {
+  const base = ELEMENTS[id];
+  if (!base) return null;
+  if (level >= 3 && base.ascendedStats) {
+    return { ...base, ...(base.forgedStats || {}), ...base.ascendedStats, level: 3 };
+  }
+  if (level >= 2 && base.forgedStats) {
+    return { ...base, ...base.forgedStats, level: 2 };
+  }
+  return { ...base, level: 1 };
+}
+
+

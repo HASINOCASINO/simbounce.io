@@ -1,0 +1,143 @@
+use the images i provided (use the real world images for basic characters, minecraft images for minecraft characters, etc)
+
+BALANCE ALL DAMAGE. What this means is that allcharacters' damage should make sense, like we cant have a rare dealing 10 without drawbacks but a a legendary dealing1 with a 378179second cooldown. Either buff/debuff damage values or just increase/decrease cooldowns or utility. This goes for future characters that I add, regardless of how much damage i want them to do, but utility of future characters stays the same, UNLESS NOTED.
+
+Iron golem doesnt work it should punch but with longer reach, builder shoud have a hotbar at the bottom of the arena and 1-9 selects different blocks (iron pickaxe [you get 1, infinte durability, used to mine blocks and attack] cobblestone [you get 10] iron blocks [you get 8] carved pumpkin [you get 2] obsidian [you get 3] lava bucket [you get 1, lava spreads slowly, turns into bucket after place and can pick up lava with no harm to the builder] powdered snow bucket [you get 1, does not spread but insta freezes in place, turns into bucket after place and can be picked up with no negative effects to builder] creeper spawn egg [you get 1, spawns creeper on your side with 10hp] snowball [you get 5, throwable projectile, +1 chill point] [if you assemble the iron and pumpkin the right way something special spawns with 30 hp!]) blocks mined with iromn pickaxe drop, broken otherwise they don't, remove electric currant, remove the shard system and add upgrades for characters customized to them (ONE upgrade per character), remove lightning reed, gargantuar shouldn't look like a beam is coming down from the sky, rather mallet should be swung with delay, [BIG UPDATE: Frisk should change soul color and use the soul sprites whenever facing a certain character, the character turns them into at the start of battle until the end.(papyrus and sans turn her blue, meaning that she has jumping physics but can jump high enough to reach the top of the arena, {mattaton rework, mettaton is immune to all damage, but a switch spawns in a random place on the edge of the arena in a waythat it blends in a little with the wall. Once attacked, mettaton becomes mettaton EX and shoots a ring of electric pulses around them with a 2sec cooldown. Once mettaton EX is renamed to mettaton. when mettaton EX is defeated (has only 50hp) she turns into mettaton NEO which shoots electric pulse rings wit a third of the cooldown.} mettaton turns her soul yellow meaning that she can shoot lasers in the direction she is facing with 0.5sec cooldown instead of sword slashes. Add muffet to Undertale and Pink to deltarune. Muffet turns her soul purple and creates three purple lines on the arens that she hops across to move and still has sword slashes. /Add Undyne, Undyne turns into Undyne the undying after death and shoots faster. Undyne creates ground spears surrounding the opponent dealing damage randomly which go away after 1sec./ Undyne turns her soul green and causes her to attack by reflecting projectiles with a shield, she does shield swipes that deal 1dmg but deal 3x parry dmg.] Kris also gets his soul changed (Give spamton neo a complete rework using his in game attacks and turns kris's soul yellow, pink turns him purple, add flowery which turns him orange and gives him charge attacks to attack.) papyrus doesn't deal ice damage but shoots white and blue bones randomly and shoots three bones per attack, blue bones you have to stay still and deal more damage if you move, white bones are normal. Susie's sonic boom is supposed to be rude buster.
+
+MAKE EVERY CHARCTER IN THE GAME HAVE A UNIQUE ATTACK, MEANING THAT SANS DOESNT JUST SHOOT LASERS LIKE HALF THE ROSTER DOES, attacks should not be exactly the same for 2 characters (exceptions are summoned characters).
+
+Create a login sytem for saving progress, and instead of Simboune.io appearing in the top left corner, it should show yur username, and simbounce.io when not signed in.
+
+ASGORE REWORK TIME!!!!!!(now a mythic which is hella rare and doesnt appear in roster until unlocked): Asgore now has 12 attacks that roll randomly with a 5sec cooldown, some being op and some being trash:
+{Fire circle} Creates an expanding circle of fireballs starting at the middle of asgore's body that move moderatley fast outwards with one fireball missing in a random place to go through, but there should be enough space for the average sized character to squeeze through te normal fireballs
+
+{fire circle 2} creates a circle of fireballs that spawn at the borders of the device screen and close in on the middle. There is one gap between the fireballs where characters can squeeze through, but not enough space between fireballs.
+
+{fire circle 3} originating at asgore, a fire circle one except with a lot of space between fireballs and is easier to dodge even for big characters like ghast
+
+{giga fireball} creates a throwable giant fireball. Press again with no cooldown to throw the fireball. Creates a fire circle 3 from contact with anything.
+
+{trident toss} creates a throwable trident. Press again to chuck it, and it very loosely (meaning medium easy to dodge) homes onto the opponent for 2 seconds
+
+{trident sweep} sweeps his trident in front of him 3 times, gets the classic 95% speed reduction while swinging
+
+{fire shroud) displays an undertale themed caution zone on the sides, top, and bottom of the arena and then covers it in a bunch of fire for 2 seconds (meaning middle is only safe area)
+
+{fire shroud 2} Does the same but the caution and fire is in the midfield, making the borders the only safe areas.
+
+{fire storm} creates a firenado just beside the arena that spews out fireballs at a medium but dodgeable rate for 10 seconds. If raging fire is in play then this attack can't roll
+
+{wildfire} creates a caution area in an x pattern across the corners of the arena and then covers it with fire for 2 seconds, similar to fire shroud.
+
+{wildfire 2} same as wildfire but in a + pattern
+
+{raging fire} A giga fireball spawns beside the arena, and then charges at the foe, dissapearing offscreen and then respawning at a random screen border and charging again. This happens 3 times. if a firenado is present then this attack can't roll
+
+{flare} rolls 25% of the time, rest are random, creates a throwable medium sized fireball.
+
+Asgore deals 5 damage with all his fire attacks, and 8 with trident attacks.
+
+NEW CHARACTER REDSTONER!!!!!!!!!!!1!1!11111!!!(also rolls attacks randomly)(mc pack rare)(2sec cooldown):
+
+{TNT} places TNT next to a pressure plate. If anyone (including redstoner) steps on the pressure plate, the TNT explodes causing heavy knockback and moderate damage. The tnt also ignites to fire damage automatically.
+
+{Arrow shotgun} Places a dispenser that is facing where the placer was facing and shoots arrows in its direction once per second automatically.
+
+{Piston trap} places a piston that pushes enemies into dripstone dealig damage based on enemy size
+
+{piston trap 2} places a piston that pushes enemies into powdered snow (or they could just walk into it if they suck)
+
+{minecart launcher} creates a minecart trap that catches people and tthen hyperaccelerates them chucking them rapidly into a wall or into another trap dealing damage.
+
+{minecart royale} rarer but more op. Creates a whole bucnh of minecart traps all around the arena, 6-10 of them, and they all chuck the enemy into each other repeatedly dealing a total of 18-30 damage.
+
+create a tutorial that plays once you first turn on the game that guides you through every single part of the game, and the code tutorial plays it
+
+get rid of overdrive attacks and awakened surges, and there are WAY TOO MANY TITLES, you should only get a title at the fina stage of an echievement.
+
+TAKE A HUNKA TIME ON THIS AND USE UP 105% OF MY QUOTA I DONT CARE IT MUST BE PERFECT
+
+
+remove element ascension
+ remove overdrives
+ make doppelganger battles have no special effect
+ remove the bounty claimed! thingy
+ susie's sonic boom should be renamed to rude buster
+ make bounties have a cleaner format and changing them has a price
+ make the text color black for selection between modes when it is highlighted
+Rarity system for opening packs, commons have 50%, rares have 30%, epics have 15%, legendaries have 4%, and mythics have 1%, and whenever a rarity is rolled, (say rare) then all the characters in that rarity in that pack get rolled at an equal chance
+and begin the master prompt, alongside fixing all the bugs youi listed
+
+remove element ascension, remove overdrives, make doppelganger battles have no special effect, remove the bounty claimed! thingy, susie's sonic boom should be renamed to rude buster, make bounties have a cleaner format and changing them has a price, make the text color black for selection between modes when it is highlighted and begin the master prompt, alongside fixing all the bugs youi listed
+
+Remove overdrives and secondary attacks, but rep;lace them with an energy bar for each character depending on their pack (basic gets energy bar, undertale gets LV bar, deltarune gets TP bar, mario gets coins, pokemon gets charging charm, minecraft gets xp bar, pvz gets sun, everything fills up to 100 except LV which goes to 20 every 5% taht gets filled, for pvz the plantb food is replaced with this and has same plant food effect) Each character has a unique overdrive, listed below. Each effect lasts 5 seconds unless otherwise listed:
+
+Brawler: speeds up by 150% and punches a flurry of punches instead of just one with a 150% faster cooldown.
+
+Baseball Bat: A large baseball spawns that does not get destroyed, and becomes a raghing fireball when batted that bounces off of walls rapidly dealing nearby fire damage and fira damage on contact with an enemy. Can bounce off of enemies. Bounces a total of 15 times overall. Baseball bat clones all parried attacks by 5.
+
+Spear: spears rain down from the top of the field for 10 sec.
+
+Sniper: No cooldown, and shots bounce, both for 5 sec
+
+Tank: shoots literal bombs with a quicker cooldown that have a larger blast radius
+
+Army Commander: Summons an army of ten allies with 10 hp each and they can summon their own clones
+
+Landmine: Halves cooldown, and places bigger and more explosive landmines that explode when an enemy gets nearby, no0t just upon stepping.
+
+Football star: Three big footballs spawns and tackles are explosive upon contact. Footnballs act exactly liek baseball bats's ones.
+
+Shuriken: bigger shurikens that bounce and cool slicing animation on contact with high knockback
+
+snowball: snowballs insta freeze and create a snow trail that applies one freeze point per second.
+
+remove farmer from game and make it code only with code farmer because it sucks
+
+boomerang: boomerangs have a 100% chain rate and they also bounbce 3 times and boomerang has less cooldown.
+
+Racer: 5 Racecars come and race all around the arena rapidly
+
+bomber: reates 3 giant bombs randomly on the arena that explode leaving fire for 20 sec and ejects 3 normal bom,bs that blow up and leave 20sec fire again.
+
+Cricket Bat: Same as baseball bat, but wickets spawn and if it with a cricket ball they deal automatic damage to all enemies alongside exploding
+
+chicken: all chicks grow up and all eggs lay 2 grown up chickens
+
+skeleton: no cooldown and fire arrows
+
+Ghast: Shoots a large fireball with a really big blast radius
+
+bye bye creeper
+
+drowned: halved cooldown, tridents bounce and create a slippery water trail where they go for 5sec
+
+remove steve
+
+remove flint and steel
+
+iron golem: becomes obsidian golem and deals much more dmg with less cooldown
+
+wither: summons 3 wither skeletons (act like steve but apply wither) and big explosion in place applying wither and dealiong dmg
+
+warden: 3 bouncing sonic shriecks plus skulkk spread whenever someone takes damage infinaatley that slows enemies.
+
+ender dragon: bouncing fireballs leaving clouds every bounce and they explode after the special is over
+
+mace: shoots wind charge after succesful hit with extremely high knockback
+
+wind charge: shoots bouncing ones and 4 at a time
+
+builder: all blocks turn into obsidian, and an iron golem with 25 hp isd spawned on ploayer side
+
+blaze: contact damage and burning, and firebnalls as big as ghast's
+
+remove electric currant
+
+frisk: 400% more damage
+
+papyrus: large bone swarm
+
+mettaton: switch not flipped = laser dealing 100  damage, switch flipped = no cooldown
+
+asgore: rapid fire barrage with fireballs rushing across screen

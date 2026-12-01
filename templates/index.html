@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimBounce - OOO Simulation Game</title>
+    <meta name="description" content="SimBounce is a retro arcade physics battle simulation game inspired by OOO Simulation. Collect characters, equip elements, open packs, and battle CPUs!">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Orbitron:wght@500;700;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div id="app-container">
+        <!-- Top Navigation Bar -->
+        <header class="top-bar">
+            <div class="logo-group">
+                <span class="logo-sub">OOO SIMULATION</span>
+                <h1 class="logo-title">SIM<span class="highlight">BOUNCE</span></h1>
+            </div>
+            
+            <nav class="nav-links">
+                <button class="nav-btn active" data-tab="arena"><span class="icon">⚔️</span> Arena</button>
+                <button class="nav-btn" data-tab="packs"><span class="icon">📦</span> Packs</button>
+                <button class="nav-btn" data-tab="elements"><span class="icon">🧪</span> Elements</button>
+                <button class="nav-btn" data-tab="loadout"><span class="icon">🛡️</span> Loadout</button>
+                <button class="nav-btn" data-tab="cpu"><span class="icon">🏆</span> CPU Battle</button>
+            </nav>
+
+            <div class="user-stats">
+                <div class="stat-pill coins-pill">
+                    <span class="coin-icon">🪙</span>
+                    <span id="coin-balance">100</span>
+                </div>
+                <button id="sound-toggle-btn" class="icon-btn" title="Toggle Sound">🔊</button>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="main-viewport">
+            
+            <!-- SECTION 1: BATTLE ARENA -->
+            <section id="tab-arena" class="tab-content active">
+                <div class="arena-layout">
+                    <!-- Retro CRT Monitor Frame -->
+                    <div class="crt-frame-wrapper">
+                        
+                        <!-- Header Matchup Display -->
+                        <div class="matchup-header">
+                            <div class="fighter-tag p1-tag">
+                                <span class="element-icon" id="p1-elem-icon">--</span>
+                                <span id="p1-name">SPEAR</span>
+                            </div>
+                            <div class="vs-badge">VS</div>
+                            <div class="fighter-tag p2-tag">
+                                <span class="element-icon" id="p2-elem-icon">--</span>
+                                <span id="p2-name">BASEBALL BAT</span>
+                            </div>
+                        </div>
+
+                        <!-- Top Weapon Icons Banner -->
+                        <div class="weapon-banner">
+                            <div class="weapon-preview" id="p1-weapon-icon">🗡️</div>
+                            <div class="weapon-preview" id="p2-weapon-icon">🏏</div>
+                        </div>
+
+                        <!-- Canvas Container -->
+                        <div class="canvas-container" id="canvas-container">
+                            <canvas id="battle-canvas" width="440" height="580"></canvas>
+
+                            <!-- Water Fill Visual Effect Overlay -->
+                            <div id="water-overlay" class="water-overlay"></div>
+
+                            <!-- Floating OOO Classic Watermark -->
+                            <div class="ooo-watermark">
+                                <span class="line1">OOO</span>
+                                <span class="line2">SIMULATION</span>
+                            </div>
+
+                            <!-- Match Result Modal Overlay -->
+                            <div id="battle-result-overlay" class="result-overlay hidden">
+                                <div class="result-card">
+                                    <h2 id="result-title" class="result-title">VICTORY!</h2>
+                                    <div class="result-subtitle" id="result-subtitle">You defeated the CPU!</div>
+                                    <div class="reward-box">
+                                        <span>Reward:</span>
+                                        <strong id="result-reward">+30 Coins 🪙</strong>
+                                    </div>
+                                    <div class="result-actions">
+                                        <button id="btn-next-battle" class="btn btn-primary">Next Battle</button>
+                                        <button id="btn-rematch" class="btn btn-secondary">Rematch</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom HUD Match Info -->
+                        <div class="matchup-footer">
+                            <div class="hp-status-bar">
+                                <span id="p1-hud-status" class="p1-color">GREEN SPEAR: 100</span>
+                                <span class="divider">|</span>
+                                <span id="p2-hud-status" class="p2-color">BLUE BASEBALL BAT: 100</span>
+                            </div>
+                            <div class="dmg-status-bar">
+                                <span id="p1-dmg-stat">DMG: 0</span>
+                                <span class="divider">|</span>
+                                <span id="p2-dmg-stat">DMG: 0</span>
+                            </div>
+                            <div class="element-status-bar" id="element-status-text">
+                                [NORMAL] | [NORMAL]
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Battle Controls Sidebar -->
+                    <div class="arena-sidebar">
+                        <div class="sidebar-panel">
+                            <h3>Battle Controls</h3>
+                            <div class="control-grid">
+                                <button id="btn-play-pause" class="btn btn-control">⏸️ Pause</button>
+                                <button id="btn-restart" class="btn btn-control">🔄 Restart</button>
+                                <button id="btn-speed" class="btn btn-control">⚡ 1x Speed</button>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-panel">
+                            <h3>Current Matchup</h3>
+                            <div class="matchup-summary">
+                                <div class="player-card p1-card">
+                                    <div class="card-role">PLAYER (GREEN)</div>
+                                    <h4 id="side-p1-name">Spear</h4>
+                                    <p id="side-p1-desc">Throws spears pinning enemies to walls.</p>
+                                    <div class="badge-row">
+                                        <span class="badge" id="side-p1-rarity">Common</span>
+                                        <span class="badge elem-badge" id="side-p1-element">No Element</span>
+                                    </div>
+                                </div>
+                                <div class="vs-divider">VS</div>
+                                <div class="player-card p2-card">
+                                    <div class="card-role">CPU (BLUE)</div>
+                                    <h4 id="side-p2-name">Baseball Bat</h4>
+                                    <p id="side-p2-desc">Charges bat & spawns ricocheting baseballs.</p>
+                                    <div class="badge-row">
+                                        <span class="badge" id="side-p2-rarity">Rare</span>
+                                        <span class="badge elem-badge" id="side-p2-element">No Element</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 2: PACK SHOP (BLOOKET STYLE) -->
+            <section id="tab-packs" class="tab-content">
+                <div class="section-header">
+                    <h2>Blooket Pack Shop</h2>
+                    <p>Spend coins to unlock new characters with unique abilities & rarities!</p>
+                </div>
+
+                <div class="packs-grid">
+                    <!-- Basic Pack -->
+                    <div class="pack-card basic-pack" data-pack="basic">
+                        <div class="pack-badge">20 Coins</div>
+                        <div class="pack-art">
+                            <span class="pack-icon">📦</span>
+                            <div class="pack-title">BASIC PACK</div>
+                        </div>
+                        <div class="pack-info">
+                            <p>Contains core fighters: Spear, Baseball Bat, Sniper, and Tank.</p>
+                            <div class="drop-rates">
+                                <span>Spear (Common 50%)</span>
+                                <span>Baseball Bat (Rare 30%)</span>
+                                <span>Sniper (Epic 15%)</span>
+                                <span>Tank (Epic 5%)</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-buy-pack" data-pack-id="basic" data-cost="20">Buy Pack (20 🪙)</button>
+                    </div>
+
+                    <!-- Minecraft Pack (Unfinished per instructions) -->
+                    <div class="pack-card minecraft-pack unfinished-pack" data-pack="minecraft">
+                        <div class="pack-badge">50 Coins</div>
+                        <div class="pack-art">
+                            <span class="pack-icon">⛏️</span>
+                            <div class="pack-title">MINECRAFT PACK</div>
+                        </div>
+                        <div class="pack-info">
+                            <p class="unfinished-text">Unfinished / Locked</p>
+                        </div>
+                        <button class="btn btn-buy-pack disabled" disabled>Unfinished</button>
+                    </div>
+
+                    <!-- PVZ Pack (Unfinished per instructions) -->
+                    <div class="pack-card pvz-pack unfinished-pack" data-pack="pvz">
+                        <div class="pack-badge">50 Coins</div>
+                        <div class="pack-art">
+                            <span class="pack-icon">🌻</span>
+                            <div class="pack-title">PVZ PACK</div>
+                        </div>
+                        <div class="pack-info">
+                            <p class="unfinished-text">Unfinished / Locked</p>
+                        </div>
+                        <button class="btn btn-buy-pack disabled" disabled>Unfinished</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 3: ELEMENTS SHOP -->
+            <section id="tab-elements" class="tab-content">
+                <div class="section-header">
+                    <h2>Elements Market</h2>
+                    <p>Equip powerful elemental properties to enhance your main attacks in battle!</p>
+                </div>
+
+                <div class="elements-grid" id="elements-grid">
+                    <!-- Elements dynamically rendered or static cards with interactive buy/equip -->
+                </div>
+            </section>
+
+            <!-- SECTION 4: LOADOUT -->
+            <section id="tab-loadout" class="tab-content">
+                <div class="section-header">
+                    <h2>Fighter Loadout</h2>
+                    <p>Select your active character and equip your chosen element for battle.</p>
+                </div>
+
+                <div class="loadout-container">
+                    <div class="character-selector-panel">
+                        <h3>Unlocked Characters</h3>
+                        <div class="characters-grid" id="unlocked-characters-grid">
+                            <!-- Character Cards -->
+                        </div>
+                    </div>
+
+                    <div class="active-loadout-preview">
+                        <h3>Active Configuration</h3>
+                        <div class="preview-card" id="loadout-preview-card">
+                            <div class="preview-avatar" id="preview-avatar">🗡️</div>
+                            <h3 id="preview-name">Spear</h3>
+                            <div class="rarity-tag" id="preview-rarity">Common</div>
+                            <div class="stat-list">
+                                <div class="stat-item"><span>Base Damage:</span> <strong id="preview-dmg">3</strong></div>
+                                <div class="stat-item"><span>Pack Origin:</span> <strong id="preview-pack">Basic</strong></div>
+                                <div class="stat-item"><span>Attack Type:</span> <span id="preview-attack">Spear throw pinning enemy</span></div>
+                                <div class="stat-item"><span>Equipped Element:</span> <strong id="preview-element" class="highlight-elem">None</strong></div>
+                            </div>
+                            <button id="btn-equip-element-trigger" class="btn btn-secondary">Change Element</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 5: CPU BATTLE SELECT -->
+            <section id="tab-cpu" class="tab-content">
+                <div class="section-header">
+                    <h2>CPU Battle Challenges</h2>
+                    <p>Test your skills against CPU opponents to earn coins and unlock packs!</p>
+                </div>
+
+                <div class="cpu-grid">
+                    <div class="cpu-card easy" data-tier="1">
+                        <div class="tier-badge">Tier 1</div>
+                        <h3>Spear Novice</h3>
+                        <div class="cpu-avatar">🗡️</div>
+                        <p>CPU uses Spear with no element. Great for practicing momentum.</p>
+                        <div class="reward-tag">Reward: 15 Coins 🪙</div>
+                        <button class="btn btn-start-cpu" data-cpu="spear_novice">Fight Novice</button>
+                    </div>
+
+                    <div class="cpu-card medium" data-tier="2">
+                        <div class="tier-badge">Tier 2</div>
+                        <h3>Slugger Bat</h3>
+                        <div class="cpu-avatar">🏏</div>
+                        <p>CPU uses Baseball Bat with Wind element. Watch out for ricocheting baseballs!</p>
+                        <div class="reward-tag">Reward: 30 Coins 🪙</div>
+                        <button class="btn btn-start-cpu" data-cpu="slugger_bat">Fight Slugger</button>
+                    </div>
+
+                    <div class="cpu-card hard" data-tier="3">
+                        <div class="tier-badge">Tier 3</div>
+                        <h3>Sharpshooter Sniper</h3>
+                        <div class="cpu-avatar">🎯</div>
+                        <p>CPU uses Sniper with Thunder element. Lethal sniper shots + stun locks!</p>
+                        <div class="reward-tag">Reward: 50 Coins 🪙</div>
+                        <button class="btn btn-start-cpu" data-cpu="sniper_elite">Fight Sniper</button>
+                    </div>
+
+                    <div class="cpu-card boss" data-tier="4">
+                        <div class="tier-badge">Boss</div>
+                        <h3>Heavy Tank Juggernaut</h3>
+                        <div class="cpu-avatar">💣</div>
+                        <p>CPU uses Tank with Fire element. Explosive heavy shells with burning DOT!</p>
+                        <div class="reward-tag">Reward: 100 Coins 🪙</div>
+                        <button class="btn btn-start-cpu" data-cpu="tank_boss">Fight Tank Boss</button>
+                    </div>
+
+                    <div class="cpu-card boss-squad" data-tier="5">
+                        <div class="tier-badge super-hard">SUPER HARD</div>
+                        <h3>CPU All-Stars Legion</h3>
+                        <div class="cpu-avatar">🗡️🏏🎯💣</div>
+                        <p>SUPER HARD! Battle all 4 fighters simultaneously on the CPU team (Spear + Bat + Sniper + Tank)!</p>
+                        <div class="reward-tag">Reward: 250 Coins 🪙</div>
+                        <button class="btn btn-start-cpu btn-super-hard" data-cpu="ultimate_squad">Challenge Super Squad</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- PACK OPENING MODAL (BLOOKET STYLE ANIMATION) -->
+    <div id="pack-opening-modal" class="modal-backdrop hidden">
+        <div class="pack-modal-content">
+            <div id="pack-stage-closed" class="pack-stage">
+                <div class="mystery-box-wrapper" id="mystery-box">
+                    <div class="box-glow"></div>
+                    <div class="box-icon" id="modal-pack-icon">📦</div>
+                </div>
+                <h3 class="opening-status" id="opening-status">Tap Box to Open!</h3>
+            </div>
+
+            <div id="pack-stage-revealed" class="pack-stage hidden">
+                <div class="reveal-card" id="reveal-card">
+                    <div class="reveal-sparkles"></div>
+                    <div class="reveal-rarity-banner" id="reveal-rarity">RARE</div>
+                    <div class="reveal-avatar" id="reveal-avatar">🏏</div>
+                    <h2 class="reveal-name" id="reveal-name">Baseball Bat</h2>
+                    <p class="reveal-desc" id="reveal-desc">Charges up bat & spawns bouncing baseballs!</p>
+                    <div class="reveal-stats">Base Damage: <strong id="reveal-dmg">7</strong></div>
+                    <button id="btn-claim-pack" class="btn btn-primary">Claim Character!</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/sound.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/physics.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/ui.js') }}"></script>
+</body>
+</html>
